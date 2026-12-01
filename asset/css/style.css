@@ -1076,23 +1076,23 @@ margin-top:0;
 padding-left:20px;
 }
 
-.edc-policy-ribbon strong {
-    font-weight: 700;
-    color: #ffffff;
+.header .edc-policy-ribbon strong {
+    color: #ffffff !important;
+    font-weight: 700 !important;
 }
 
-.edc-policy-ribbon i {
-    margin-right: 7px;
-    color: #e0a52b;
+.header .edc-policy-ribbon i {
+    color: #e0a52b !important;
+    margin-right: 8px;
 }
 
 @media (max-width: 767px) {
-    .edc-policy-ribbon {
-        padding: 10px 12px;
+    .header .edc-policy-ribbon {
+        padding: 11px 12px !important;
     }
 
-    .edc-policy-ribbon p {
-        font-size: 12px;
-        line-height: 1.6;
+    .header .edc-policy-ribbon p {
+        font-size: 12px !important;
+        line-height: 1.6 !important;
     }
 }
