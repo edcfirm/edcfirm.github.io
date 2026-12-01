@@ -1075,3 +1075,24 @@ margin-top:0;
 .related-services ul{
 padding-left:20px;
 }
+
+.edc-policy-ribbon strong {
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.edc-policy-ribbon i {
+    margin-right: 7px;
+    color: #e0a52b;
+}
+
+@media (max-width: 767px) {
+    .edc-policy-ribbon {
+        padding: 10px 12px;
+    }
+
+    .edc-policy-ribbon p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
